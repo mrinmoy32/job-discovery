@@ -1,10 +1,10 @@
 {
-  "run_started": "2026-11-30T15:55:20.029652+00:00",
-  "run_finished": "2026-11-30T15:58:13.831527+00:00",
-  "raw_jobs_fetched": 8142,
-  "jobs_matched_filters": 9,
-  "new_jobs_shown_today": 9,
-  "broken_seed_entries": 35,
+  "run_started": "2026-12-01T22:56:23.573119+00:00",
+  "run_finished": "2026-12-01T22:59:01.486738+00:00",
+  "raw_jobs_fetched": 8129,
+  "jobs_matched_filters": 8,
+  "new_jobs_shown_today": 8,
+  "broken_seed_entries": 36,
   "html_source_warnings": [
     {
       "source": "wellfound:frontend-engineer",

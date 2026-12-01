@@ -1,28 +1,6 @@
 [
   {
     "source": "greenhouse",
-    "company": "Coinbase",
-    "title": "Senior Frontend Engineer, Portfolio",
-    "location": "Remote - USA",
-    "job_url": "https://www.coinbase.com/careers/positions/8285182?gh_jid=8285182",
-    "description_html": "",
-    "posted_at": "2026-10-30T11:22:42-04:00",
-    "external_id": "8285182",
-    "matched_skills": [
-      "React",
-      "TypeScript"
-    ],
-    "country_match": "Remote (unspecified)",
-    "visa_signal": "unclear",
-    "description_snippet": "<div class=\"content-intro\"><p>Ready to do the most impactful work of your career? <span><a href=\"https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;utm_source=coinbase\" target=\"_blank\">Coinbase</a></span> is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, ",
-    "contact_emails": [],
-    "contact_phones": [],
-    "has_named_contact": false,
-    "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Coinbase",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
-  },
-  {
-    "source": "greenhouse",
     "company": "Reddit",
     "title": "Frontend Engineer, Ads",
     "location": "Remote - United States",
@@ -42,7 +20,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
+    "discovered_at": "2026-12-01T22:56:23.573119+00:00"
   },
   {
     "source": "greenhouse",
@@ -65,7 +43,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
+    "discovered_at": "2026-12-01T22:56:23.573119+00:00"
   },
   {
     "source": "greenhouse",
@@ -88,7 +66,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
+    "discovered_at": "2026-12-01T22:56:23.573119+00:00"
   },
   {
     "source": "greenhouse",
@@ -110,7 +88,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
+    "discovered_at": "2026-12-01T22:56:23.573119+00:00"
   },
   {
     "source": "greenhouse",
@@ -133,7 +111,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
+    "discovered_at": "2026-12-01T22:56:23.573119+00:00"
   },
   {
     "source": "greenhouse",
@@ -155,7 +133,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
+    "discovered_at": "2026-12-01T22:56:23.573119+00:00"
   },
   {
     "source": "greenhouse",
@@ -177,7 +155,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
+    "discovered_at": "2026-12-01T22:56:23.573119+00:00"
   },
   {
     "source": "greenhouse",
@@ -199,6 +177,6 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Calendly",
-    "discovered_at": "2026-11-30T15:55:20.029652+00:00"
+    "discovered_at": "2026-12-01T22:56:23.573119+00:00"
   }
 ]
