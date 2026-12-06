@@ -6,7 +6,7 @@
     "location": "Remote - United States",
     "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
     "description_html": "",
-    "posted_at": "2026-12-03T07:11:11-05:00",
+    "posted_at": "2026-12-05T19:15:47-05:00",
     "external_id": "8194576",
     "matched_skills": [
       "React",
@@ -20,7 +20,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-12-05T13:35:02.258778+00:00"
+    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
   },
   {
     "source": "greenhouse",
@@ -29,7 +29,7 @@
     "location": "Remote - United States",
     "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8175520",
     "description_html": "",
-    "posted_at": "2026-12-03T07:11:14-05:00",
+    "posted_at": "2026-12-05T19:15:49-05:00",
     "external_id": "8175520",
     "matched_skills": [
       "React",
@@ -43,7 +43,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-12-05T13:35:02.258778+00:00"
+    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
   },
   {
     "source": "greenhouse",
@@ -65,7 +65,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-12-05T13:35:02.258778+00:00"
+    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
   },
   {
     "source": "greenhouse",
@@ -88,7 +88,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-12-05T13:35:02.258778+00:00"
+    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
   },
   {
     "source": "greenhouse",
@@ -110,7 +110,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-12-05T13:35:02.258778+00:00"
+    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
   },
   {
     "source": "greenhouse",
@@ -132,6 +132,6 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-12-05T13:35:02.258778+00:00"
+    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
   }
 ]
