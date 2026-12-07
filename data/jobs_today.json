@@ -20,7 +20,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
+    "discovered_at": "2026-12-07T15:55:10.980252+00:00"
   },
   {
     "source": "greenhouse",
@@ -43,7 +43,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
+    "discovered_at": "2026-12-07T15:55:10.980252+00:00"
   },
   {
     "source": "greenhouse",
@@ -65,7 +65,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
+    "discovered_at": "2026-12-07T15:55:10.980252+00:00"
   },
   {
     "source": "greenhouse",
@@ -88,7 +88,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
+    "discovered_at": "2026-12-07T15:55:10.980252+00:00"
   },
   {
     "source": "greenhouse",
@@ -97,7 +97,7 @@
     "location": "Bengaluru, India",
     "job_url": "https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353",
     "description_html": "",
-    "posted_at": "2026-12-04T11:41:55-05:00",
+    "posted_at": "2026-12-07T10:51:57-05:00",
     "external_id": "8358353",
     "matched_skills": [
       "React",
@@ -110,7 +110,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
+    "discovered_at": "2026-12-07T15:55:10.980252+00:00"
   },
   {
     "source": "greenhouse",
@@ -119,7 +119,7 @@
     "location": "Toronto, Ontario, Canada",
     "job_url": "https://www.okta.com/company/careers/opportunity/8208369?gh_jid=8208369",
     "description_html": "",
-    "posted_at": "2026-12-04T15:16:27-05:00",
+    "posted_at": "2026-12-07T10:51:57-05:00",
     "external_id": "8208369",
     "matched_skills": [
       "React",
@@ -132,6 +132,6 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-12-06T13:47:39.434258+00:00"
+    "discovered_at": "2026-12-07T15:55:10.980252+00:00"
   }
 ]
