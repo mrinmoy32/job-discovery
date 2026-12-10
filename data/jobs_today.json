@@ -6,7 +6,7 @@
     "location": "Remote - United States",
     "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
     "description_html": "",
-    "posted_at": "2026-12-05T19:15:47-05:00",
+    "posted_at": "2026-12-10T11:10:32-05:00",
     "external_id": "8194576",
     "matched_skills": [
       "React",
@@ -20,30 +20,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-12-09T18:10:09.081892+00:00"
-  },
-  {
-    "source": "greenhouse",
-    "company": "Reddit",
-    "title": "Senior Frontend Engineer, Ads Creative",
-    "location": "Remote - United States",
-    "job_url": "https://job-boards.greenhouse.io/reddit/jobs/8175520",
-    "description_html": "",
-    "posted_at": "2026-12-05T19:15:49-05:00",
-    "external_id": "8175520",
-    "matched_skills": [
-      "React",
-      "JavaScript",
-      "TypeScript"
-    ],
-    "country_match": "United States",
-    "visa_signal": "unclear",
-    "description_snippet": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"> <div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa=\"message-text\"> <div class=\"p-block_kit_renderer\" data-qa=\"block-kit-renderer\"> <div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"> <div class=\"p-rich_text_block\"> <div class=\"p-r",
-    "contact_emails": [],
-    "contact_phones": [],
-    "has_named_contact": false,
-    "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-12-09T18:10:09.081892+00:00"
+    "discovered_at": "2026-12-10T19:57:25.316091+00:00"
   },
   {
     "source": "greenhouse",
@@ -65,30 +42,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-12-09T18:10:09.081892+00:00"
-  },
-  {
-    "source": "greenhouse",
-    "company": "Databricks",
-    "title": "Senior Software Frontend Engineer \u2013 Dashboards",
-    "location": "Vancouver, Canada",
-    "job_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8230883002",
-    "description_html": "",
-    "posted_at": "2026-12-04T04:21:30-05:00",
-    "external_id": "8230883002",
-    "matched_skills": [
-      "React",
-      "JavaScript",
-      "TypeScript"
-    ],
-    "country_match": "Canada",
-    "visa_signal": "unclear",
-    "description_snippet": "<p>P-1443<br><br>At Databricks, we\u2019re passionate about enabling data teams to solve the world\u2019s toughest problems \u2014 from accelerating medical breakthroughs to building the next generation of intelligent products. We do this by creating the world\u2019s best <strong>Data Intelligence Platform</strong>, empowering customers to turn massive data into deep, actionable insights.</p> <p>Founded by engineers ",
-    "contact_emails": [],
-    "contact_phones": [],
-    "has_named_contact": false,
-    "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-12-09T18:10:09.081892+00:00"
+    "discovered_at": "2026-12-10T19:57:25.316091+00:00"
   },
   {
     "source": "greenhouse",
@@ -110,7 +64,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-12-09T18:10:09.081892+00:00"
+    "discovered_at": "2026-12-10T19:57:25.316091+00:00"
   },
   {
     "source": "greenhouse",
@@ -132,6 +86,6 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-12-09T18:10:09.081892+00:00"
+    "discovered_at": "2026-12-10T19:57:25.316091+00:00"
   }
 ]
