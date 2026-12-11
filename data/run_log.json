@@ -1,7 +1,7 @@
 {
-  "run_started": "2026-12-10T19:57:25.316091+00:00",
-  "run_finished": "2026-12-10T20:00:02.224808+00:00",
-  "raw_jobs_fetched": 8038,
+  "run_started": "2026-12-11T21:10:00.850881+00:00",
+  "run_finished": "2026-12-11T21:12:41.511657+00:00",
+  "raw_jobs_fetched": 8066,
   "jobs_matched_filters": 4,
   "new_jobs_shown_today": 4,
   "broken_seed_entries": 36,
