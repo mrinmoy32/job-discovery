@@ -20,7 +20,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Reddit",
-    "discovered_at": "2026-12-18T10:41:42.838984+00:00"
+    "discovered_at": "2026-12-19T10:13:07.342106+00:00"
   },
   {
     "source": "greenhouse",
@@ -42,7 +42,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Databricks",
-    "discovered_at": "2026-12-18T10:41:42.838984+00:00"
+    "discovered_at": "2026-12-19T10:13:07.342106+00:00"
   },
   {
     "source": "greenhouse",
@@ -64,7 +64,7 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-12-18T10:41:42.838984+00:00"
+    "discovered_at": "2026-12-19T10:13:07.342106+00:00"
   },
   {
     "source": "greenhouse",
@@ -86,6 +86,6 @@
     "contact_phones": [],
     "has_named_contact": false,
     "linkedin_recruiter_search": "https://www.linkedin.com/search/results/people/?keywords=recruiter+OR+%22talent+acquisition%22+OR+%22technical+recruiter%22+Okta",
-    "discovered_at": "2026-12-18T10:41:42.838984+00:00"
+    "discovered_at": "2026-12-19T10:13:07.342106+00:00"
   }
 ]
